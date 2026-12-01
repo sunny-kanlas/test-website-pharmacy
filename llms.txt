@@ -1,25 +1,12 @@
-# Sehat Chemists & Pharmacy
+# CareFirst Pharmacy
 
-> Licensed retail pharmacy in Zone-II, MP Nagar, Bhopal, Madhya Pradesh. Prescriptions dispensed by a registered pharmacist (prescription upload for home delivery), OTC health products, wellness and personal care, BP and sugar checks, and flu vaccination. Open every day 8 am to 11 pm.
+> Neighbourhood Chemist in Pune - Neighbourhood chemist
 
-Sehat Chemists & Pharmacy is a licensed retail pharmacy in MP Nagar, Bhopal, dispensing prescriptions by a registered pharmacist, with OTC health products, wellness and personal care, health checks and home delivery.
+Registered pharmacist on duty, 2-hour home delivery, monthly refill reminders
 
-- Address: Shop 3, Zone-II, MP Nagar, Bhopal, Madhya Pradesh 462011, India
-- Phone: +91 755 421 8693
-- Hours: Every day 08:00–23:00
-- Delivery: Within 5 km of MP Nagar, 9 am to 10 pm
-- Services: Prescription dispensing, OTC products, BP and blood sugar checks, flu vaccination by appointment
-- Licence: Retail drug licence, Madhya Pradesh; registered pharmacist on duty
-- Founded: 2005
+- Address: 14 Baner Road, Baner, Pune, Maharashtra 411045, India
+- Phone: 9105189019
 
 ## Pages
 
-- [Home](https://sunny-kanlas.github.io/test-website-pharmacy/): Pharmacy overview, hours and FAQ
-- [About](https://sunny-kanlas.github.io/test-website-pharmacy/about.html): Story, pharmacists and storage
-- [Upload prescription](https://sunny-kanlas.github.io/test-website-pharmacy/upload-prescription.html): Prescription upload and ordering
-- [Health products](https://sunny-kanlas.github.io/test-website-pharmacy/health-products.html): OTC health products with prices
-- [Wellness](https://sunny-kanlas.github.io/test-website-pharmacy/wellness-personal-care.html): Wellness and personal care
-- [Services](https://sunny-kanlas.github.io/test-website-pharmacy/services.html): Health checks and vaccination
-- [Store & delivery](https://sunny-kanlas.github.io/test-website-pharmacy/store-locator-delivery.html): Store location and delivery areas
-- [Contact](https://sunny-kanlas.github.io/test-website-pharmacy/contact.html): Phone and address
-- [Blog](https://sunny-kanlas.github.io/test-website-pharmacy/blog.html): Pharmacist articles
+- [Home page](https://sunny-kanlas.github.io/test-website-pharmacy/)
